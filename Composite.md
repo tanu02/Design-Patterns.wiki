@@ -1,5 +1,5 @@
 Create Dish by using different ingredients.
-https://imgbb.com/
+https://ibb.co/m9nzKU
 
 Calculate the cost of a project(Team example)
-https://imgbb.com/
+https://ibb.co/hg7oDp
